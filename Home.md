@@ -62,6 +62,6 @@ O sistema abrange todos os estudantes que utilizam o Anki no seu dia-a-dia para 
 |Papel        |Criar conta; utilizar o chat para indicar o tópico de vocabulário ou palavra específica sobre o qual deseja aprender para criação dos modelos de flashcards; utilizar CSV gerado pelo Ankit para a adição de cards a qualquer baralho; ver estatísticas sobre seu aprendizado, como: número de flashcards adicionados, quais idiomas estou estudando, quais cards têm áudio ou não, entre outros.
 |Representante|Estudante de idiomas autodidata ou matriculado em alguma instituição.
 
-## Casos de Uso
+## Diagrama de Casos de Uso
 
 ![Ankit - Casos de Uso](https://github.com/gentil-eilison/Ankit-Backend/assets/64379460/70673471-cb81-4e62-9a28-0e750cfad5c1)
