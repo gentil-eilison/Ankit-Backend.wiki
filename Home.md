@@ -65,3 +65,7 @@ O sistema abrange todos os estudantes que utilizam o Anki no seu dia-a-dia para 
 ## Diagrama de Casos de Uso
 
 ![Ankit - Casos de Uso](https://github.com/gentil-eilison/Ankit-Backend/assets/64379460/70673471-cb81-4e62-9a28-0e750cfad5c1)
+
+## Modelo Lógico
+
+![Ankit - Modelo Lógico](https://github.com/gentil-eilison/Ankit-Backend/assets/64379460/22ba72b0-f36d-4b38-bb43-0b0f83b0539e)
