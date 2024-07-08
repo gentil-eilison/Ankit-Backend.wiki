@@ -160,3 +160,189 @@ para que eu possa importar esse arquivo no aplicativo do Anki e então adicionar
 - **Critérios de aceitação**: Dado que eu tenha requisitado *N* cards para um determinado idioma,
 ao clicar no botão de baixar todas as informações para os cards de forma organizada em um arquivo CSV,
 eu devo conseguir ter acesso ao arquivo e usá-lo para importação no Anki.
+
+#### RF009: Criação de Uma Sessão de Estudos de Um Idioma
+
+- **Prioridade**: 10;
+
+- **História de usuário**: Como um estudante,
+eu quero iniciar uma sessão, como se fosse uma conversa com a IA, para estudar um determinado idioma,
+para que eu consiga fazer perguntas e ganhar conhecimento sobre determinado vocabulário;
+
+- **Critérios de aceitação**: Dado que eu esteja logado no sistema,
+ao selecionar o idioma ativo e criar uma sessão de estudos,
+eu devo ser capaz de ver uma tela de conversação com a IA, indicando que a sessão foi iniciada.
+
+#### RF010: Solicitar Geração de Flashcard de Um Determinado Termo
+
+- **Prioridade**: 10;
+
+- **História de usuário**: Como um estudante,
+eu quero ser capaz de solicitar ao Ankit a criação de uma preview de flashcard contendo uma frase e a definição ou tradução de um determinado termo do idioma utilizado na sessão de estudos,
+para que eu possa aprender sobre ele e, posteriormente, ser capaz de adicionar a informação ao meu Anki;
+
+- **Critérios de aceitação**: Dado que eu esteja logado e em uma sessão de estudos,
+ao informar à plataforma que quero aprender uma nova palavra e informá-la,
+eu devo ser capaz de ver a sua definição ou tradução, indicando qual será a frente e o verso do cartão.
+
+#### RF011: Solicitar Geração de Flashcards Sobre um Determinado Tópico
+
+- **Prioridade**: 10;
+
+- **História de usuário**: Como um estudante,
+eu quero ser capaz de solicitar, através de algum tópico, *N* flashcards com as diversas palavras que fazem parte deste tópico
+para que eu possa ser capaz de ter informações sobre aquele tema de forma centralizada e formatada para o meu Anki;
+
+- **Critérios de aceitação**: Dado que eu esteja logado e em uma sessão de estudos,
+quando eu informar que quero aprender o vocabulário de um determinado tópico,
+o Ankit deve me retornar uma lista formatada de flashcards com vocabulário diversificado sobre o tópico informado.
+
+#### RF012: Encerrar Sessão de Estudo
+
+- **Prioridade**: 8;
+
+- **História de usuário**: Como estudante,
+eu quero ser capaz de finalizar a sessão de estudos de um determinado idioma no Ankit de maneira segura,
+para que eu possa realizar outra tarefa na plataforma;
+
+- **Critérios de aceitação**: Dado que eu esteja logado e em uma sessão de estudos ativa,
+ao utilizar a navegação do site para encerrar a sessão,
+devo ver uma confirmação de que a sessão foi encerrada e ser redirecionado para outra página.
+
+## Detalhamento de Requisitos
+
+### RF-001 (Requisito Funcional Especificado: Criação de conta do usuário por meio da plataforma)
+
+**Descrição:** O sistema deve permitir que usuários consigam criar contas, a partir de um formulário, no sistema sem depender de provedores de login.
+
+**Detalhamento:**
+
+-   A partir da tela de login, o usuário que não tiver uma conta poderá utilizar a interface para ser direcionado ao formulário de criação de conta;
+
+-   O usuário irá preencher seus dados pessoais e de estudos de idiomas, sendo eles: nome completo; e-mail, senha, nível de escolaridade e nacionalidade;
+
+-   A conta do usuário será criada, e ele será levado à página pessoal dele.
+
+**Critérios de Aceitação:**
+
+1.  Usabilidade: O formulário deve fornecer informações suficientes para o preenchimento correto dos campos, incluindo informações sobre erros do usuário e máscaras. Além disso, o formulário deve apresentar campo de confirmação de senha;
+
+2.  Segurança: O formulário deve possuir validação na parte do cliente.
+
+### RF-002 (Requisito Funcional Especificado: Criar uma conta utilizando login social do Google)
+
+**Descrição:** O sistema deve permitir que os usuários consigam criar suas contas/logar no sistema a partir de sua conta Google, mesmo que já tenham uma conta cadastrada com o e-mail do Gmail.
+
+**Detalhamento:**
+
+-   A partir da tela de login, o usuário clica no botão de realizar login/cadastramento da conta para que haja a autenticação pela Google;
+
+-   Se ele já tiver uma conta associada ao Ankit com o mesmo e-mail do Gmail, a conta Google será associada a conta do Ankit;
+
+-   Se não houver uma conta associada ao Ankit, a conta do usuário é criada através da API da Google.
+
+-   O usuário é redirecionado a uma página de formulário de detalhamento de sua conta do Ankit, onde irá preencher seus dados para poder acessar a plataforma, sendo estes: nome completo, nível de escolaridade e nacionalidade;
+
+-   A conta do usuário será criada, e ele será levado à página pessoal dele.
+
+**Critérios de Aceitação:**
+
+1.  Usabilidade: O formulário deve fornecer informações suficientes para o preenchimento correto dos campos, incluindo informações sobre erros do usuário e máscaras. Além disso, o formulário deve apresentar campo de confirmação de senha;
+
+2.  Segurança: O formulário deve possuir validação na parte do cliente.
+
+### RF-003 (Requisito Funcional Especificado: Associação de conta Google com conta já criada)
+
+**Descrição:** O sistema deve permitir que um usuário que tenha criado um conta por meio do formulário da plataforma associe essa conta à sua conta Google, tornando possível que ele consiga fazer login com as duas contas.
+
+**Detalhamento:**
+
+-   A partir da tela de perfil pessoa, o usuário poderá verificar o estado de associação a alguma conta Google;
+
+-   Caso esse estado indique que não há associação, o usuário poderá utilizar a interface, através de um clique de botão, que deseja fazer uma associação;
+
+-   Uma nova janela será aberta com o formulário de autenticação da Google, possibilitando o usuário a seleção da conta;
+
+-   A conta é associada àquela criada através da plataforma.
+
+-   Caso o usuário queira desassociar a sua conta do Ankit da sua conta Google, basta clicar no botão de remover a associação.
+
+**Critérios de Aceitação:**
+
+1.  Usabilidade: A indicação de estado de associação não pode ser ambígua, permitindo que o usuário veja claramente se ela existe ou não; A associação ou desassociação deve ser realizada, no máximo, por 2 cliques. Além disso, devem ser exibidos feedbacks informativos sobre erros;
+
+2.  Segurança: A conta Google não pode ser associada a 2 ou mais contas criadas por meio da plataforma.
+
+### RF-004 (Requisito Funcional Especificado: Atualizar dados pessoais e educativos)
+
+**Descrição:** O sistema deve permitir que, uma vez que a conta do usuário seja criada, haja a possibilidade dele alterar qualquer dado -- desde que não seja o e-mail -- em sua página do perfil. São eles: o nome; a senha, caso a conta não esteja associada a uma conta Google; o nível de escolaridade e a nacionalidade.
+
+**Detalhamento:**
+
+-   Na página do perfil, o usuário poderá ir no(s) campo(s) do formulário onde está(ão) contido(as) a(s) informação(ões) que ele deseja alterar;
+
+-   Depois disso, basta clicar no botão de salvar alterações.
+
+**Critérios de Aceitação:**
+
+1.  Usabilidade: o formulário deve possuir máscaras e informações suficientes em seus campos para que o usuário consiga preenchê-lo da forma correta, evitando erros;
+
+2.  Segurança: O formulário deverá ser validado pelo cliente.
+
+### RF-005 (Requisito Funcional Especificado: Visualização de dados estatísticos de estudo pessoais)
+
+**Descrição:** O sistema deve permitir que o usuário visualize um apanhado geral de seus dados de estudo na plataforma, contendo diversas informações sobre sua utilização do Ankit ao longo do tempo.
+
+**Detalhamento:**
+
+-   Na página do usuário, o sistema deve apresentar a ele os seus dados sobre a utilização da plataforma, com a possibilidade de filtrar por: neste mês, últimos seis meses e neste ano;
+
+-   O sistema deve apresentar dados como: quantidade de sessões por idioma estudado; estimativa de quantidade de cards adicionados para cada idioma; ofensiva de dias na plataforma; e tempo total de estudo na plataforma, que é resultado do tempo decorrido de cada sessão de estudo iniciada e terminada.
+
+**Critérios de Aceitação:**
+
+1.  Performance: O tempo de atualização das informações a partir do filtro deve ser rápido;
+
+2.  Usabilidade: A disposição das informações na interface deve ser feita da maneira mais clara possível, sem sobreposição de informações e de fácil identificação e leitura por parte do usuário.
+
+### RF-006 (Requisito Funcional Especificado: Estudo de vocabulário de um determinado idioma a partir de uma sessão de estudo)
+
+**Descrição:** O sistema deve permitir que o usuário crie uma sessão de estudo de um idioma informado em seu cadastro, possibilitando a ele a solicitação da criação de um ou mais flashcards para o Anki.
+
+**Detalhamento:**
+
+-   A partir da página principal, o usuário deve ser capaz de criar uma sessão de estudo por meio do clique de um botão e posterior seleção do idioma e um nome para a seção de estudo;
+
+-   Ao entrar na sessão de estudo, o usuário indicará ao assistente se ele deseja aprender sobre uma palavra ou um tema específico de vocabulário;
+
+-   O usuário irá digitar a palavra ou tópico sobre o qual deseja aprender;
+
+-   O usuário também deverá informar qual tipo de flashcard ele deseja utilizar: básico, intermediário ou avançado;
+
+-   O assistente irá devolver para o usuário modelos de flashcard para o Anki;
+
+-   O usuário irá informar se deseja realizar o download do arquivo comma separated values (CSV), contendo a informação de todos os cards para adição automática ao Anki;
+
+-   O usuário também pode optar por copiar e colar os modelos e os arquivos para o seu Anki.
+
+**Critérios de Aceitação:**
+
+1.  Usabilidade: A interação com o assistente deve ser feita de maneira análoga ao Chat GPT, com dados mais controlados antes do usuário informar realmente algo ao assistente; A interface deve ser projetada de modo que minimize o máximo possível os erros de prompt cometidos pelo usuário; Caso haja erros com os serviços utilizados, informar o usuário de maneira adequada, mantendo-o ciente dos problemas que são da aplicação;
+
+2.  Performance: O tempo de resposta do sistema a partir do prompt do usuário deve ser de, no máximo, alguns segundos.
+
+### RF-007 (Requisito Funcional Especificado: Exclusão de conta)
+
+**Descrição:** O Ankit deve permitir que um usuário consiga realizar a deleção de sua conta, desde que haja uma cadastrada no sistema -- associada a sua conta Google ou não.
+
+**Detalhamento:**
+
+-   Na página de perfil do usuário, ele deve conseguir excluir sua conta através de um botão. Apertar neste botão irá abrir um modal de confirmação;
+
+-   Para que haja a deleção de conta, o usuário tem que clicar no botão de confirmação de exclusão de conta.
+
+**Critérios de Aceitação:**
+
+1.  Usabilidade: é obrigatório a inclusão de um modal para confirmar a exclusão da conta, visto que o usuário pode clicar sem querer no botão de deleção.
+
+2. Segurança: Todos os dados relacionados a esse usuário deverão ser apagados do sistema.
