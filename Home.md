@@ -61,7 +61,7 @@ O sistema abrange todos os estudantes que utilizam o Anki no seu dia-a-dia para 
 
 ## Modelo Lógico
 
-![Ankit - Modelo Lógico](https://github.com/gentil-eilison/Ankit-Backend/assets/64379460/22ba72b0-f36d-4b38-bb43-0b0f83b0539e)
+![Modelo Lógico - Ankit Atualizado](https://github.com/gentil-eilison/Ankit-Backend/assets/64379448/3d3e74d3-6bb8-4104-aced-c15ee4b056c3)
 
 ## Requisitos Funcionais (*User Stories*)
 
