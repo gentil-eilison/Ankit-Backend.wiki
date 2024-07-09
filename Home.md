@@ -41,9 +41,9 @@ O sistema abrange todos os estudantes que utilizam o Anki no seu dia-a-dia para 
 |Papel        |Gerenciar o login do usuário e seus dados pessoais, utilizando o protocolo OAuth2 para se comunicar com o Ankit 
 |Representante|Google.
 
-##### 3.2.2. Anki-X
+##### 3.2.2. ChatGPT
 
-|Descrição    |Modelo personalizado de Chat GPT específico para a criação de modelos de flashcards do Anki de diversos tipos|
+|Descrição    |Modelo de inteligência artifical que gera texto como responsta a partir de entradas do usuário|
 |-------------|-------------------|
 |Papel        |Receber entradas dos estudantes, que irão conter comandos para gerar flashcards de um assunto ou termo específico em um idioma e retornar a definição ou definições para os termos do tema.
 |Representante|Chat GPT, disponibilizado pela OpenAI.
