@@ -24,7 +24,7 @@ O Documento de Visão do Sistema documenta apenas as necessidades e funcionalida
 
 ### 2. Descrição do Produto
 
-O sistema se resume a uma aplicação web que irá servir como um chat, através do qual os usuários irão conseguir solicitar para o assistente alguma palavra ou tópico sobre o qual ele quer aprender em um determinado idioma. A partir dessa entrada, o chat irá criar flashcards em um formato, para que os usuários consigam adicionar os cartões ao software de repetição espaçada (spaced repetition software - SRS) Anki de maneira semi-automática, agilizando o processo mecânico da criação deles e concentrando as informações do vocabulário ou tópico de aprendizado do estudante em um único sistema.
+O sistema se resume a uma aplicação *web* que irá servir como um *chat*, através do qual os usuários irão conseguir solicitar para o assistente alguma palavra ou tópico sobre o qual ele quer aprender em um determinado idioma. A partir dessa entrada, o chat irá criar *flashcards* em um formato, para que os usuários consigam adicionar os cartões ao *software* de repetição espaçada (*spaced repetition software* - SRS) Anki de maneira semi-automática, agilizando o processo mecânico da criação deles e concentrando as informações do vocabulário ou tópico de aprendizado do estudante em um único sistema.
 
 ### 3. Envolvimento
 
@@ -43,7 +43,7 @@ O sistema abrange todos os estudantes que utilizam o Anki no seu dia-a-dia para 
 
 ##### 3.2.2. ChatGPT
 
-|Descrição    |Modelo de inteligência artifical que gera texto como responsta a partir de entradas do usuário|
+|Descrição    |Modelo de inteligência artificial que gera texto como resposta a partir de entradas do usuário|
 |-------------|-------------------|
 |Papel        |Receber entradas dos estudantes, que irão conter comandos para gerar flashcards de um assunto ou termo específico em um idioma e retornar a definição ou definições para os termos do tema.
 |Representante|Chat GPT, disponibilizado pela OpenAI.
@@ -52,7 +52,7 @@ O sistema abrange todos os estudantes que utilizam o Anki no seu dia-a-dia para 
 
 |Descrição    |Estudante cadastrado no sistema que utiliza o Anki para fazer flashcards nos seus estudos|
 |-------------|-------------------|
-|Papel        |Criar conta; utilizar o chat para indicar o tópico de vocabulário ou palavra específica sobre o qual deseja aprender para criação dos modelos de flashcards; utilizar CSV gerado pelo Ankit para a adição de cards a qualquer baralho; ver estatísticas sobre seu aprendizado, como: número de flashcards adicionados, quais idiomas estou estudando, quais cards têm áudio ou não, entre outros.
+|Papel        |Criar conta; utilizar o chat para indicar o tópico de vocabulário ou palavra específica sobre o qual deseja aprender para criação dos modelos de *flashcards*; utilizar CSV gerado pelo Ankit para a adição de cards a qualquer baralho; ver estatísticas sobre seu aprendizado, como: número de *flashcards* adicionados, quais idiomas estou estudando, entre outros.
 |Representante|Estudante de idiomas autodidata ou matriculado em alguma instituição.
 
 ## Diagrama de Casos de Uso
@@ -178,7 +178,7 @@ eu devo ser capaz de ver uma tela de conversação com a IA, indicando que a ses
 - **Prioridade**: 10;
 
 - **História de usuário**: Como um estudante,
-eu quero ser capaz de solicitar ao Ankit a criação de uma preview de flashcard contendo uma frase e a definição ou tradução de um determinado termo do idioma utilizado na sessão de estudos,
+eu quero ser capaz de solicitar ao Ankit a criação de uma *preview* de *flashcard* contendo uma frase e a definição ou tradução de um determinado termo do idioma utilizado na sessão de estudos,
 para que eu possa aprender sobre ele e, posteriormente, ser capaz de adicionar a informação ao meu Anki;
 
 - **Critérios de aceitação**: Dado que eu esteja logado e em uma sessão de estudos,
@@ -190,12 +190,12 @@ eu devo ser capaz de ver a sua definição ou tradução, indicando qual será a
 - **Prioridade**: 10;
 
 - **História de usuário**: Como um estudante,
-eu quero ser capaz de solicitar, através de algum tópico, *N* flashcards com as diversas palavras que fazem parte deste tópico
+eu quero ser capaz de solicitar, através de algum tópico, *N* *flashcards* com as diversas palavras que fazem parte deste tópico
 para que eu possa ser capaz de ter informações sobre aquele tema de forma centralizada e formatada para o meu Anki;
 
 - **Critérios de aceitação**: Dado que eu esteja logado e em uma sessão de estudos,
 quando eu informar que quero aprender o vocabulário de um determinado tópico,
-o Ankit deve me retornar uma lista formatada de flashcards com vocabulário diversificado sobre o tópico informado.
+o Ankit deve me retornar uma lista formatada de *flashcards* com vocabulário diversificado sobre o tópico informado.
 
 #### RF012: Encerrar Sessão de Estudo
 
@@ -221,7 +221,7 @@ devo ver uma confirmação de que a sessão foi encerrada e ser redirecionado pa
 
 -   O usuário irá preencher seus dados pessoais e de estudos de idiomas, sendo eles: nome completo; e-mail, senha, nível de escolaridade e nacionalidade;
 
--   A conta do usuário será criada, e ele será levado à página pessoal dele.
+-   A conta do usuário será criada, e ele será levado à página principal do sistema.
 
 **Critérios de Aceitação:**
 
@@ -231,19 +231,19 @@ devo ver uma confirmação de que a sessão foi encerrada e ser redirecionado pa
 
 ### RF-002 (Requisito Funcional Especificado: Criar uma conta utilizando login social do Google)
 
-**Descrição:** O sistema deve permitir que os usuários consigam criar suas contas/logar no sistema a partir de sua conta Google, mesmo que já tenham uma conta cadastrada com o e-mail do Gmail.
+**Descrição:** O sistema deve permitir que os usuários consigam criar suas contas/logar no sistema a partir de sua conta Google.
 
 **Detalhamento:**
 
 -   A partir da tela de login, o usuário clica no botão de realizar login/cadastramento da conta para que haja a autenticação pela Google;
 
--   Se ele já tiver uma conta associada ao Ankit com o mesmo e-mail do Gmail, a conta Google será associada a conta do Ankit;
+-   Se ele já tiver uma conta associada ao Ankit com o mesmo e-mail do Gmail, o usuário será informado que já existe uma conta com o e-mail utilizado;
 
 -   Se não houver uma conta associada ao Ankit, a conta do usuário é criada através da API da Google.
 
 -   O usuário é redirecionado a uma página de formulário de detalhamento de sua conta do Ankit, onde irá preencher seus dados para poder acessar a plataforma, sendo estes: nome completo, nível de escolaridade e nacionalidade;
 
--   A conta do usuário será criada, e ele será levado à página pessoal dele.
+-   A conta do usuário será criada, e ele será levado à página principal do sistema.
 
 **Critérios de Aceitação:**
 
@@ -257,7 +257,7 @@ devo ver uma confirmação de que a sessão foi encerrada e ser redirecionado pa
 
 **Detalhamento:**
 
--   A partir da tela de perfil pessoa, o usuário poderá verificar o estado de associação a alguma conta Google;
+-   A partir da tela de perfil pessoal, o usuário poderá verificar o estado de associação a alguma conta Google;
 
 -   Caso esse estado indique que não há associação, o usuário poderá utilizar a interface, através de um clique de botão, que deseja fazer uma associação;
 
@@ -269,19 +269,19 @@ devo ver uma confirmação de que a sessão foi encerrada e ser redirecionado pa
 
 **Critérios de Aceitação:**
 
-1.  Usabilidade: A indicação de estado de associação não pode ser ambígua, permitindo que o usuário veja claramente se ela existe ou não; A associação ou desassociação deve ser realizada, no máximo, por 2 cliques. Além disso, devem ser exibidos feedbacks informativos sobre erros;
+1.  Usabilidade: A indicação de estado de associação não pode ser ambígua, permitindo que o usuário veja claramente se ela existe ou não; A associação ou desassociação deve ser realizada, no máximo, por 2 cliques (excluindo os da conta Google). Além disso, devem ser exibidos *feedbacks* informativos sobre erros;
 
 2.  Segurança: A conta Google não pode ser associada a 2 ou mais contas criadas por meio da plataforma.
 
 ### RF-004 (Requisito Funcional Especificado: Atualizar dados pessoais e educativos)
 
-**Descrição:** O sistema deve permitir que, uma vez que a conta do usuário seja criada, haja a possibilidade dele alterar qualquer dado -- desde que não seja o e-mail -- em sua página do perfil. São eles: o nome; a senha, caso a conta não esteja associada a uma conta Google; o nível de escolaridade e a nacionalidade.
+**Descrição:** O sistema deve permitir que, uma vez que a conta do usuário seja criada, haja a possibilidade dele alterar qualquer dado -- desde que não seja o e-mail -- em sua página do perfil. São eles: o nome; a senha; o nível de escolaridade e a nacionalidade.
 
 **Detalhamento:**
 
 -   Na página do perfil, o usuário poderá ir no(s) campo(s) do formulário onde está(ão) contido(as) a(s) informação(ões) que ele deseja alterar;
 
--   Depois disso, basta clicar no botão de salvar alterações.
+-   Depois disso, basta clicar no botão de salvar alterações ou, no caso de redefinição de senha, ir para o link informado no e-mail.
 
 **Critérios de Aceitação:**
 
@@ -307,7 +307,7 @@ devo ver uma confirmação de que a sessão foi encerrada e ser redirecionado pa
 
 ### RF-006 (Requisito Funcional Especificado: Estudo de vocabulário de um determinado idioma a partir de uma sessão de estudo)
 
-**Descrição:** O sistema deve permitir que o usuário crie uma sessão de estudo de um idioma informado em seu cadastro, possibilitando a ele a solicitação da criação de um ou mais flashcards para o Anki.
+**Descrição:** O sistema deve permitir que o usuário crie uma sessão de estudo de um idioma informado em seu cadastro, possibilitando a ele a solicitação da criação de um ou mais *flashcards* para o Anki.
 
 **Detalhamento:**
 
@@ -317,19 +317,19 @@ devo ver uma confirmação de que a sessão foi encerrada e ser redirecionado pa
 
 -   O usuário irá digitar a palavra ou tópico sobre o qual deseja aprender;
 
--   O usuário também deverá informar qual tipo de flashcard ele deseja utilizar: básico, intermediário ou avançado;
+-   O usuário também deverá informar qual tipo de *flashcard* ele deseja utilizar: básico, intermediário ou avançado;
 
--   O assistente irá devolver para o usuário modelos de flashcard para o Anki;
+-   O assistente irá devolver para o usuário modelos de *flashcard* para o Anki;
 
--   O usuário irá informar se deseja realizar o download do arquivo comma separated values (CSV), contendo a informação de todos os cards para adição automática ao Anki;
+-   O usuário irá informar se deseja realizar o *download* do arquivo *comma separated values* (CSV), contendo a informação de todos os *cards* para adição semi-automática ao Anki;
 
 -   O usuário também pode optar por copiar e colar os modelos e os arquivos para o seu Anki.
 
 **Critérios de Aceitação:**
 
-1.  Usabilidade: A interação com o assistente deve ser feita de maneira análoga ao Chat GPT, com dados mais controlados antes do usuário informar realmente algo ao assistente; A interface deve ser projetada de modo que minimize o máximo possível os erros de prompt cometidos pelo usuário; Caso haja erros com os serviços utilizados, informar o usuário de maneira adequada, mantendo-o ciente dos problemas que são da aplicação;
+1.  Usabilidade: A interação com o assistente deve ser feita de maneira análoga ao Chat GPT, com dados mais controlados antes do usuário informar realmente algo ao assistente; A interface deve ser projetada de modo que minimize o máximo possível os erros de *prompt* cometidos pelo usuário; Caso haja erros com os serviços utilizados, informar o usuário de maneira adequada, mantendo-o ciente dos problemas que são da aplicação;
 
-2.  Performance: O tempo de resposta do sistema a partir do prompt do usuário deve ser de, no máximo, alguns segundos.
+2.  Performance: O tempo de resposta do sistema a partir do *prompt* do usuário deve ser de, no máximo, alguns segundos.
 
 ### RF-007 (Requisito Funcional Especificado: Exclusão de conta)
 
