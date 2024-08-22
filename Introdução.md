@@ -1,0 +1,6 @@
+# O Que é o Ankit?
+
+O Ankit é uma plataforma on-line gratuita para estudo de idiomas de modalidade oral-auditiva. Dentro dele, o estudante terá à disposição a criação de sessões de estudo de um determinado idioma. A partir dessas seções, será possível solicitar ao assistente da plataforma a criação de modelos de *flashcard* para o Anki, um sistema de repetição espaçada bastante utilizado para estudos de diversos assuntos. Esses modelos são compostos pela parte frontal, que contém a pergunta; e a parte traseira, na qual a resposta à pergunta é escrita. Ao finalizar a sessão de estudo, o usuário poderá baixar um arquivo *comma separated values* (CSV) com todo o vocabulário adquirido, pronto para inseri-lo em seu baralho do Anki. Algumas outras funcionalidades são:
+
+1. Visualização de estatísticas de uso da plataforma, como tempo total de estudo; ofensiva atual; maior ofensiva; números de cartões adicionados por idioma da plataforma; e quantidade de sessões de estudo criadas por idioma da plataforma; com possibilidade de filtros de tempo;
+2. Listagem de sessões de estudo, junto com filtros por título da sessão e idioma dela.
