@@ -1,1 +1,1 @@
-Bem-vindo à pagina da wiki da API do Ankit!
+Bem-vindo à wiki do Ankit!
